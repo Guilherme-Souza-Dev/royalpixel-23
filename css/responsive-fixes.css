@@ -1,0 +1,145 @@
+/* Correções de Responsividade */
+
+/* Melhorias para tablets */
+@media (max-width: 1024px) {
+    .container {
+        max-width: 95%;
+        padding: 0 1rem;
+    }
+    
+    .hero {
+        gap: 2rem;
+        padding: 1.5rem;
+    }
+    
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+/* Melhorias para mobile */
+@media (max-width: 768px) {
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 1rem;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .contact-content {
+        gap: 2rem;
+    }
+    
+    .news-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
+
+/* Melhorias para mobile pequeno */
+@media (max-width: 480px) {
+    .main-content {
+        margin-top: 70px;
+    }
+    
+    .hero-title {
+        font-size: 0.8rem;
+        line-height: 1.3;
+        word-break: break-word;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.6rem;
+    }
+    
+    .section-title {
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+    }
+    
+    .project-card {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .project-card h3 {
+        font-size: 0.7rem;
+    }
+    
+    .project-card p {
+        font-size: 0.5rem;
+    }
+}
+
+/* Melhorias para telas muito pequenas */
+@media (max-width: 320px) {
+    .navbar {
+        padding: 0.5rem;
+    }
+    
+    .logo h1 {
+        font-size: 0.8rem;
+    }
+    
+    .hero {
+        padding: 1rem 0.5rem;
+    }
+    
+    .hero-title {
+        font-size: 0.7rem;
+    }
+    
+    .container {
+        padding: 0 0.5rem;
+    }
+    
+    .btn {
+        padding: 0.5rem;
+        font-size: 0.5rem;
+    }
+}
+
+/* Correções de acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Melhorias para modo escuro */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text-contrast: 1.2;
+    }
+    
+    body {
+        filter: contrast(var(--text-contrast));
+    }
+}
+
+/* Melhorias para impressão */
+@media print {
+    .header,
+    .footer,
+    .floating-pixels,
+    .news-particles,
+    .parallax-background {
+        display: none !important;
+    }
+    
+    .main-content {
+        margin-top: 0;
+    }
+    
+    .section {
+        display: block !important;
+        page-break-inside: avoid;
+    }
+}

@@ -1,0 +1,431 @@
+/* Seção de Notícias com Parallax */
+
+.news-section {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.parallax-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 120%;
+    height: 120%;
+    z-index: -1;
+}
+
+.parallax-layer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-repeat: repeat-x;
+    animation: parallaxMove 20s linear infinite;
+}
+
+.parallax-layer.stars {
+    background-image: 
+        radial-gradient(2px 2px at 20px 30px, #ffffff, transparent),
+        radial-gradient(2px 2px at 40px 70px, #ffffff, transparent),
+        radial-gradient(1px 1px at 90px 40px, #ffffff, transparent),
+        radial-gradient(1px 1px at 130px 80px, #ffffff, transparent),
+        radial-gradient(2px 2px at 160px 30px, #ffffff, transparent);
+    background-size: 200px 100px;
+    animation-duration: 50s;
+}
+
+.parallax-layer.planets {
+    background-image: 
+        radial-gradient(circle at 10% 20%, #ff6b6b 30px, transparent 31px),
+        radial-gradient(circle at 80% 60%, #4ecdc4 20px, transparent 21px),
+        radial-gradient(circle at 50% 80%, #ffe66d 25px, transparent 26px);
+    background-size: 400px 200px;
+    animation-duration: 30s;
+    opacity: 0.7;
+}
+
+.parallax-layer.meteors {
+    background-image: 
+        linear-gradient(45deg, #ffd700 2px, transparent 2px),
+        linear-gradient(135deg, #ffd700 1px, transparent 1px);
+    background-size: 100px 50px;
+    animation-duration: 15s;
+    opacity: 0.5;
+}
+
+@keyframes parallaxMove {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-200px); }
+}
+
+.news-container {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.news-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.news-title {
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    animation: titlePulse 3s ease-in-out infinite;
+}
+
+@keyframes titlePulse {
+    0%, 100% { 
+        text-shadow: 2px 2px 0px var(--black), 0 0 20px var(--gold);
+        transform: scale(1);
+    }
+    50% { 
+        text-shadow: 2px 2px 0px var(--black), 0 0 30px var(--gold), 0 0 40px var(--gold);
+        transform: scale(1.02);
+    }
+}
+
+.news-subtitle {
+    font-size: 0.8rem;
+    color: var(--white);
+    opacity: 0.8;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.news-card {
+    background: rgba(0, 0, 0, 0.7);
+    border: 3px solid var(--purple-primary);
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.news-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, var(--gold), var(--purple-primary), var(--gold));
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.news-card:hover::before {
+    opacity: 1;
+}
+
+.news-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: var(--gold);
+    box-shadow: 0 20px 40px rgba(255, 215, 0, 0.2);
+}
+
+.news-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.news-date {
+    font-size: 0.6rem;
+    color: var(--gold);
+    background: rgba(255, 215, 0, 0.1);
+    padding: 0.3rem 0.6rem;
+    border: 1px solid var(--gold);
+}
+
+.news-status {
+    font-size: 0.5rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 0;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.news-status.live {
+    background: #ff4757;
+    color: white;
+    animation: livePulse 1.5s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.news-status.recent {
+    background: #2ed573;
+    color: white;
+}
+
+.news-card h3 {
+    color: var(--gold);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.news-card p {
+    font-size: 0.7rem;
+    line-height: 1.6;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+}
+
+.news-image {
+    width: 100%;
+    height: 150px;
+    background: linear-gradient(45deg, var(--purple-primary), var(--purple-dark));
+    border: 2px solid var(--gold);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 0.6rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.news-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.news-image:hover img {
+    transform: scale(1.05);
+}
+
+.image-fallback,
+.image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, var(--purple-primary), var(--purple-dark));
+    color: var(--gold);
+    font-size: 0.6rem;
+    text-align: center;
+    padding: 1rem;
+}
+
+.news-tags {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.news-tag {
+    font-size: 0.5rem;
+    padding: 0.2rem 0.5rem;
+    background: rgba(106, 76, 147, 0.3);
+    border: 1px solid var(--purple-primary);
+    color: var(--white);
+}
+
+.news-source {
+    font-size: 0.5rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    padding: 0.3rem 0.6rem;
+    background: rgba(255, 215, 0, 0.1);
+    border: 1px solid var(--gold);
+    display: inline-block;
+}
+
+.news-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.news-btn {
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--gold);
+    background: transparent;
+    color: var(--gold);
+    font-family: inherit;
+    font-size: 0.6rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.news-btn:hover {
+    background: var(--gold);
+    color: var(--black);
+    transform: translateY(-2px);
+}
+
+.news-link {
+    background: rgba(255, 215, 0, 0.1);
+    border-color: var(--gold);
+}
+
+.news-link:hover {
+    background: var(--gold);
+    color: var(--black);
+    text-decoration: none;
+}
+
+.news-loading {
+    text-align: center;
+    padding: 2rem;
+    color: var(--gold);
+    font-size: 0.8rem;
+}
+
+.loading-spinner {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 3px solid rgba(255, 215, 0, 0.3);
+    border-top: 3px solid var(--gold);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 1rem;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.news-refresh {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.refresh-btn {
+    padding: 1rem 2rem;
+    border: 3px solid var(--gold);
+    background: transparent;
+    color: var(--gold);
+    font-family: inherit;
+    font-size: 0.7rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.refresh-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.refresh-btn:hover::before {
+    left: 100%;
+}
+
+.refresh-btn:hover {
+    background: var(--gold);
+    color: var(--black);
+    transform: scale(1.05);
+}
+
+/* Efeitos de partículas */
+.news-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    animation: particleFloat 6s linear infinite;
+}
+
+@keyframes particleFloat {
+    0% {
+        transform: translateY(100vh) translateX(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px) translateX(50px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .news-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .news-title {
+        font-size: 1.5rem;
+    }
+    
+    .news-card {
+        padding: 1.5rem;
+    }
+    
+    .news-card-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .news-actions {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .news-container {
+        padding: 2rem 1rem;
+    }
+    
+    .news-title {
+        font-size: 1.2rem;
+    }
+    
+    .news-card {
+        padding: 1rem;
+    }
+}

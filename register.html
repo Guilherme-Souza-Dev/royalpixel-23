@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - PixelRoyal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/register.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="register-container">
+        <div class="register-background">
+            <div class="pixel-clouds"></div>
+            <div class="pixel-mountains"></div>
+        </div>
+        
+        <div class="register-content">
+            <div class="register-character">
+                <div class="character-sprite"></div>
+                <div class="character-shadow"></div>
+            </div>
+            
+            <div class="register-form-container">
+                <h1 class="pixel-text register-title">Junte-se ao Reino Pixel</h1>
+                
+                <form id="register-form" class="register-form">
+                    <div class="form-group">
+                        <label for="username" class="pixel-label">Usuário *</label>
+                        <input type="text" id="username" name="username" required minlength="3" maxlength="20" autocomplete="username">
+                        <div class="input-decoration"></div>
+                        <div class="input-help">3-20 caracteres, sem espaços</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="pixel-label">Email *</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                        <div class="input-decoration"></div>
+                        <div class="input-help">Seu melhor email para contato</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="fullname" class="pixel-label">Nome Completo *</label>
+                        <input type="text" id="fullname" name="fullname" required autocomplete="name">
+                        <div class="input-decoration"></div>
+                        <div class="input-help">Como você gostaria de ser chamado</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password" class="pixel-label">Senha *</label>
+                        <input type="password" id="password" name="password" required minlength="6" autocomplete="new-password">
+                        <div class="input-decoration"></div>
+                        <div class="password-strength">
+                            <div class="strength-bar"></div>
+                            <span class="strength-text">Mínimo 6 caracteres</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirm-password" class="pixel-label">Confirmar Senha *</label>
+                        <input type="password" id="confirm-password" name="confirm-password" required autocomplete="new-password">
+                        <div class="input-decoration"></div>
+                        <div class="input-help match-indicator">Digite a senha novamente</div>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <span class="checkmark"></span>
+                            Aceito os <a href="#" class="terms-link">termos de uso</a> e <a href="#" class="terms-link">política de privacidade</a>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary register-btn" disabled>
+                        <span class="btn-text">Criar Conta</span>
+                        <div class="btn-pixels"></div>
+                    </button>
+                    
+                    <div class="form-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <span class="progress-text">0/5 campos preenchidos</span>
+                    </div>
+                    
+                    <div class="register-links">
+                        <a href="index.html" class="pixel-link">← Voltar ao Início</a>
+                        <a href="#" id="login-link" class="pixel-link">Já tem conta? Entrar</a>
+                    </div>
+                </form>
+                
+                <div id="register-message" class="register-message"></div>
+            </div>
+        </div>
+        
+        <div class="floating-pixels"></div>
+    </div>
+    
+    <script src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+        <title>PixelRoyal - Portfólio de Guilherme Souza Santos | Desenvolvedor Full Stack</title>
+        <meta name="description" content="Portfólio profissional de Guilherme Souza Santos, Engenheiro de Software especializado em desenvolvimento web moderno com pixel art.">
+        <meta name="keywords" content="desenvolvedor, full stack, javascript, react, node.js, pixel art, portfólio">
+        <meta name="author" content="Guilherme Souza Santos">
+        <meta property="og:title" content="PixelRoyal - Portfólio Guilherme Souza Santos">
+        <meta property="og:description" content="Desenvolvedor Full Stack especializado em soluções web modernas">
+        <meta property="og:type" content="website">
+        <link rel="canonical" href="https://pixelroyal.com">
+        <link rel="stylesheet" href="css/loading.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/pixel-world.css">
+        <link rel="stylesheet" href="css/register.css">
+        <link rel="stylesheet" href="css/user-panel.css">
+        <link rel="stylesheet" href="css/engineer.css">
+        <link rel="stylesheet" href="css/news.css">
+        <link rel="stylesheet" href="css/responsive-fixes.css">
+        <link rel="stylesheet" href="css/ui-fixes.css">
+        <link rel="stylesheet" href="css/responsive-complete.css">
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Tela de Loading com OldBaron -->
+        <div id="loading-screen" class="loading-screen">
+            <div class="loading-content">
+                <div class="oldbaron-mascot">
+                    <div class="baron-body"></div>
+                    <div class="baron-eyes"></div>
+                    <div class="baron-hat"></div>
+                </div>
+                <div class="loading-text">
+                    <h2 class="pixel-text">OldBaron</h2>
+                    <p class="loading-message">Aguarde um momento...</p>
+                    <div class="loading-dots">
+                        <span>.</span><span>.</span><span>.</span>
+                    </div>
+                </div>
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+            </div>
+        </div>
+        
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1 class="pixel-text">PixelRoyal</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#portfolio" class="nav-link">Projetos</a></li>
+                    <li><a href="#noticias" class="nav-link">Notícias</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                    <li class="nav-separator"></li>
+                    <li><a href="#cadastro" class="nav-link register-link">Cadastrar</a></li>
+                    <li><button id="login-btn" class="login-btn">Logar</button></li>
+                </ul>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </header>
+
+        
+        <main class="main-content">
+        
+            <section id="home" class="section active">
+                <div class="hero">
+                    <div class="hero-content">
+                        <h2 class="hero-title pixel-text">Guilherme Souza Santos</h2>
+                        <p class="hero-subtitle">Desenvolvedor & Criador de Conteúdo</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary">Ver Projetos</button>
+                            <button class="btn btn-secondary">Contato</button>
+                        </div>
+                    </div>
+                    <div class="hero-profile">
+                        <div class="developer-showcase">
+                            <div class="developer-frame">
+                                <div class="frame-glow"></div>
+                                <img src="images/perfil.jpg" alt="Foto de perfil de Guilherme Souza Santos, Engenheiro de Software e criador do PixelRoyal" class="developer-image" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                <div class="developer-fallback" style="display: none;">
+                                    <div class="pixel-character-large"></div>
+                                </div>
+                                <div class="developer-badge">
+                                    <span class="badge-text">DEV</span>
+                                </div>
+                            </div>
+                            <div class="developer-info">
+                                <h3 class="developer-name pixel-text">Guilherme Souza Santos</h3>
+                                <p class="developer-title">🚀 Engenheiro de Software & Desenvolvedor Full Stack</p>
+                                <p class="developer-subtitle">Criador do PixelRoyal</p>
+                                <div class="developer-stats">
+                                    <div class="stat-badge">
+                                        <span class="stat-icon">💻</span>
+                                        <span class="stat-text">5+ Anos</span>
+                                    </div>
+                                    <div class="stat-badge">
+                                        <span class="stat-icon">🎯</span>
+                                        <span class="stat-text">50+ Projetos</span>
+                                    </div>
+                                    <div class="stat-badge">
+                                        <span class="stat-icon">⭐</span>
+                                        <span class="stat-text">Expert</span>
+                                    </div>
+                                </div>
+                                <div class="developer-signature">
+                                    <span class="signature-text">"Transformando ideias em código"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        
+            <section id="portfolio" class="section">
+                <div class="container">
+                    <h2 class="section-title pixel-text">Meus Projetos</h2>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="project-image"></div>
+                            <h3>Projeto 1</h3>
+                            <p>Descrição do projeto em desenvolvimento</p>
+                            <button class="btn btn-small">Ver Mais</button>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image"></div>
+                            <h3>Projeto 2</h3>
+                            <p>Descrição do projeto em desenvolvimento</p>
+                            <button class="btn btn-small">Ver Mais</button>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image"></div>
+                            <h3>Projeto 3</h3>
+                            <p>Descrição do projeto em desenvolvimento</p>
+                            <button class="btn btn-small">Ver Mais</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="noticias" class="section news-section">
+                <div class="parallax-background">
+                    <div class="parallax-layer stars"></div>
+                    <div class="parallax-layer planets"></div>
+                    <div class="parallax-layer meteors"></div>
+                </div>
+                
+                <div class="news-container">
+                    <div class="news-header">
+                        <h2 class="news-title pixel-text">Tech News</h2>
+                        <p class="news-subtitle">Últimas notícias de tecnologia e desenvolvimento</p>
+                    </div>
+                    
+                    <div id="news-grid" class="news-grid">
+                        <div class="news-loading">
+                            <div class="loading-spinner"></div>
+                            <p>Carregando notícias...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="news-refresh">
+                        <button id="refresh-news" class="refresh-btn">
+                            🔄 Atualizar Notícias
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="news-particles"></div>
+            </section>
+
+            <section id="cadastro" class="section register-section">
+                <div class="register-container">
+                    <div class="register-background">
+                        <div class="pixel-clouds"></div>
+                        <div class="pixel-mountains"></div>
+                    </div>
+                    
+                    <div class="register-content">
+                        <div class="register-character">
+                            <div class="character-sprite"></div>
+                            <div class="character-shadow"></div>
+                        </div>
+                        
+                        <div class="register-form-container">
+                            <h2 class="register-title pixel-text">Junte-se ao Reino Pixel</h2>
+                            
+                            <form id="register-form" class="register-form">
+                                <div class="form-group">
+                                    <label for="reg-username" class="pixel-label">Usuário *</label>
+                                    <input type="text" id="reg-username" name="username" required minlength="3" maxlength="20" autocomplete="username">
+                                    <div class="input-decoration"></div>
+                                    <div class="input-help">3-20 caracteres, sem espaços</div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="reg-email" class="pixel-label">Email *</label>
+                                    <input type="email" id="reg-email" name="email" required autocomplete="email">
+                                    <div class="input-decoration"></div>
+                                    <div class="input-help">Seu melhor email para contato</div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="reg-fullname" class="pixel-label">Nome Completo *</label>
+                                    <input type="text" id="reg-fullname" name="fullname" required autocomplete="name">
+                                    <div class="input-decoration"></div>
+                                    <div class="input-help">Como você gostaria de ser chamado</div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="reg-password" class="pixel-label">Senha *</label>
+                                    <input type="password" id="reg-password" name="password" required minlength="6" autocomplete="new-password">
+                                    <div class="input-decoration"></div>
+                                    <div class="password-strength">
+                                        <div class="strength-bar"></div>
+                                        <span class="strength-text">Mínimo 6 caracteres</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="reg-confirm-password" class="pixel-label">Confirmar Senha *</label>
+                                    <input type="password" id="reg-confirm-password" name="confirm-password" required autocomplete="new-password">
+                                    <div class="input-decoration"></div>
+                                    <div class="input-help match-indicator">Digite a senha novamente</div>
+                                </div>
+                                
+                                <div class="form-group checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="reg-terms" name="terms" required>
+                                        <span class="checkmark"></span>
+                                        Aceito os <a href="#" class="terms-link">termos de uso</a> e <a href="#" class="terms-link">política de privacidade</a>
+                                    </label>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary register-btn" disabled>
+                                    <span class="btn-text">Criar Conta</span>
+                                    <div class="btn-pixels"></div>
+                                </button>
+                                
+                                <div class="form-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                    <span class="progress-text">0/5 campos preenchidos</span>
+                                </div>
+                            </form>
+                            
+                            <div id="register-message" class="register-message"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-pixels"></div>
+                </div>
+            </section>
+
+            <section id="contato" class="section">
+                <div class="container">
+                    <h2 class="section-title pixel-text">Contato</h2>
+                    <div class="contact-content">
+                        <div class="contact-info">
+                            <h3>Vamos conversar!</h3>
+                            <p>Entre em contato para projetos, colaborações ou apenas para trocar uma ideia sobre tecnologia.</p>
+                            <div class="contact-links">
+                                <a href="mailto:guilherme@pixelroyal.com" class="contact-link">📧 Email</a>
+                                <a href="#" class="contact-link">💼 LinkedIn</a>
+                                <a href="https://github.com/Guilherme-Souza-Dev" class="contact-link">🐙 GitHub</a>
+                            </div>
+                        </div>
+                        <form id="contact-form" class="contact-form">
+                            <input type="text" name="name" placeholder="Seu nome" required>
+                            <input type="email" name="email" placeholder="Seu email" required>
+                            <textarea name="message" placeholder="Sua mensagem" required></textarea>
+                            <button type="submit" class="btn btn-primary">Enviar</button>
+                            <div id="contact-message" class="contact-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        
+        <div id="login-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 class="pixel-text">Login</h2>
+                <form id="login-form" class="login-form">
+                    <input type="text" id="username" placeholder="Usuário" required>
+                    <input type="password" id="password" placeholder="Senha" required>
+                    <button type="submit" class="btn btn-primary">Entrar</button>
+                </form>
+                <div id="login-message" class="login-message"></div>
+            </div>
+        </div>
+
+        
+        <footer class="footer">
+            <div class="container">
+                <p class="pixel-text">&copy; 2025 Todos os direitos reservados a Guilherme Souza Santos</p>
+            </div>
+        </footer>
+
+        <script src="js/responsive-handler.js"></script>
+        <script src="js/error-handler.js"></script>
+        <script src="js/validation.js"></script>
+        <script src="js/loading.js"></script>
+        <script src="js/performance-optimizer.js"></script>
+        <script src="js/performance.js"></script>
+        <script src="js/main.js"></script>
+        <script src="js/login.js"></script>
+        <script src="js/contact.js"></script>
+        <script src="js/engineer.js"></script>
+        <script src="js/news.js"></script>
+        <script src="js/register-inline.js"></script>
+        <script src="js/developer-showcase.js"></script>
+    </body>
+</html>

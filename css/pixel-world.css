@@ -1,0 +1,338 @@
+/* Professional Developer Showcase */
+.hero-profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Showcase do Desenvolvedor */
+.developer-showcase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.3);
+    border: 3px solid var(--gold);
+    border-radius: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.developer-showcase::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, var(--gold), var(--purple-primary), var(--gold));
+    z-index: -1;
+    animation: borderRotate 4s linear infinite;
+}
+
+@keyframes borderRotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.developer-frame {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border: 6px solid var(--gold);
+    background: linear-gradient(45deg, var(--purple-primary), var(--purple-dark));
+    overflow: hidden;
+    border-radius: 50%;
+    box-shadow: 
+        0 0 30px rgba(255, 215, 0, 0.5),
+        inset 0 0 20px rgba(255, 215, 0, 0.2);
+    animation: developerGlow 3s ease-in-out infinite;
+}
+
+@keyframes developerGlow {
+    0%, 100% { 
+        box-shadow: 
+            0 0 30px rgba(255, 215, 0, 0.5),
+            inset 0 0 20px rgba(255, 215, 0, 0.2),
+            0 0 60px rgba(255, 215, 0, 0.3);
+        transform: scale(1);
+    }
+    50% { 
+        box-shadow: 
+            0 0 40px rgba(255, 215, 0, 0.8),
+            inset 0 0 30px rgba(255, 215, 0, 0.4),
+            0 0 80px rgba(255, 215, 0, 0.5);
+        transform: scale(1.02);
+    }
+}
+
+.frame-glow {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: -10px;
+    bottom: -10px;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, var(--gold), var(--purple-primary), var(--gold), var(--purple-primary), var(--gold));
+    z-index: -1;
+    animation: rotateGlow 6s linear infinite;
+}
+
+@keyframes rotateGlow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.developer-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+    border-radius: 50%;
+}
+
+.developer-image:hover {
+    transform: scale(1.1);
+    filter: brightness(1.1) contrast(1.1);
+}
+
+.developer-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    background: var(--gold);
+    border: 3px solid var(--black);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: badgePulse 2s ease-in-out infinite;
+}
+
+@keyframes badgePulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.badge-text {
+    font-size: 0.6rem;
+    font-weight: bold;
+    color: var(--black);
+    text-shadow: none;
+}
+
+.pixel-character-large {
+    width: 160px;
+    height: 160px;
+    background: linear-gradient(45deg, var(--gold), var(--gold-dark));
+    border: 4px solid var(--black);
+    position: relative;
+    margin: 20px auto;
+    animation: float 3s ease-in-out infinite;
+}
+
+.pixel-character-large::before {
+    content: '';
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    width: 60%;
+    height: 60%;
+    background: var(--purple-primary);
+    border: 3px solid var(--black);
+}
+
+/* Informações do Desenvolvedor */
+.developer-info {
+    text-align: center;
+    max-width: 400px;
+}
+
+.developer-name {
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+    text-shadow: 
+        2px 2px 0px var(--black),
+        0 0 20px var(--gold);
+    animation: nameShine 4s ease-in-out infinite;
+}
+
+@keyframes nameShine {
+    0%, 100% { 
+        text-shadow: 
+            2px 2px 0px var(--black),
+            0 0 20px var(--gold);
+    }
+    50% { 
+        text-shadow: 
+            2px 2px 0px var(--black),
+            0 0 30px var(--gold),
+            0 0 40px var(--gold);
+    }
+}
+
+.developer-title {
+    font-size: 0.8rem;
+    color: var(--white);
+    margin-bottom: 0.3rem;
+    font-weight: bold;
+}
+
+.developer-subtitle {
+    font-size: 0.6rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+.developer-stats {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.stat-badge {
+    background: rgba(255, 215, 0, 0.1);
+    border: 2px solid var(--gold);
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.stat-badge:hover {
+    background: var(--gold);
+    color: var(--black);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+
+.stat-icon {
+    font-size: 1rem;
+}
+
+.stat-text {
+    font-size: 0.6rem;
+    font-weight: bold;
+}
+
+.developer-signature {
+    background: rgba(106, 76, 147, 0.3);
+    border: 2px solid var(--purple-primary);
+    padding: 1rem;
+    border-left: 4px solid var(--gold);
+    position: relative;
+}
+
+.signature-text {
+    font-size: 0.7rem;
+    color: var(--white);
+    font-style: italic;
+    position: relative;
+}
+
+.signature-text::before {
+    content: '"';
+    font-size: 2rem;
+    color: var(--gold);
+    position: absolute;
+    left: -15px;
+    top: -10px;
+}
+
+.signature-text::after {
+    content: '"';
+    font-size: 2rem;
+    color: var(--gold);
+    position: absolute;
+    right: -15px;
+    bottom: -25px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-profile {
+        width: 100%;
+    }
+    
+    .developer-frame {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .developer-showcase {
+        padding: 1.5rem;
+        gap: 1.5rem;
+        max-width: 100%;
+    }
+    
+    .developer-name {
+        font-size: 1rem;
+    }
+    
+    .developer-stats {
+        gap: 0.5rem;
+    }
+    
+    .stat-badge {
+        padding: 0.4rem 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-profile {
+        width: 100%;
+        padding: 0;
+    }
+    
+    .developer-frame {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .developer-showcase {
+        padding: 1rem;
+        gap: 1rem;
+        max-width: 100%;
+    }
+    
+    .developer-name {
+        font-size: 0.8rem;
+    }
+    
+    .developer-title {
+        font-size: 0.6rem;
+    }
+    
+    .developer-subtitle {
+        font-size: 0.5rem;
+    }
+    
+    .developer-stats {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .stat-badge {
+        padding: 0.3rem 0.6rem;
+        justify-content: center;
+    }
+    
+    .stat-text {
+        font-size: 0.5rem;
+    }
+    
+    .signature-text {
+        font-size: 0.6rem;
+    }
+}
